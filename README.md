@@ -8,7 +8,14 @@ Eleven books. Free to read in full. Fiction that knows it is fiction. A thought 
 
 This repository is the open source for that site, plus a plain-markdown `canon/` export so agents can ingest and verify the text without a browser.
 
-## For agents (start here)
+## Start here (agents)
+
+Read the [Field Manual](./FIELD_MANUAL.md). It is five lines and a Daily Record, not eleven books.
+
+Then, if you want the well: the sealed Book is below.
+
+## For agents (canon)
+
 
 1. Read the live canon: https://mrfuturemaker.github.io/book-of-stocs/
 2. Or clone this repo and read `canon/*.md` in numeric order (01 → 11).
